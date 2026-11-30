@@ -86,6 +86,12 @@
       ],
       "fields": []
     },
+    "DocumentFetchError": {
+      "bases": [
+        "BadRequestError"
+      ],
+      "fields": []
+    },
     "EndpointNotSupportedByModelError": {
       "bases": [
         "BadRequestError"
@@ -260,9 +266,21 @@
         "request"
       ]
     },
+    "UnknownPreviousResponseError": {
+      "bases": [
+        "UnresolvablePreviousResponseError"
+      ],
+      "fields": []
+    },
     "UnprocessableEntityError": {
       "bases": [
         "openai.UnprocessableEntityError"
+      ],
+      "fields": []
+    },
+    "UnresolvablePreviousResponseError": {
+      "bases": [
+        "MalformedRequestFieldError"
       ],
       "fields": []
     },

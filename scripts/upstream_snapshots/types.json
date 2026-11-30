@@ -392,6 +392,7 @@
         "output_cost_per_image_512",
         "output_cost_per_image_token",
         "output_cost_per_image_token_batches",
+        "output_cost_per_image_token_flex",
         "output_cost_per_image_token_priority",
         "output_cost_per_pixel",
         "output_cost_per_reasoning_token",
@@ -509,6 +510,12 @@
         "content_type",
         "filename",
         "headers"
+      ]
+    },
+    "FailureLoggedCost": {
+      "bases": [],
+      "fields": [
+        "cost"
       ]
     },
     "Function": {
@@ -943,6 +950,7 @@
         "output_cost_per_image_512",
         "output_cost_per_image_token",
         "output_cost_per_image_token_batches",
+        "output_cost_per_image_token_flex",
         "output_cost_per_image_token_priority",
         "output_cost_per_pixel",
         "output_cost_per_reasoning_token",
@@ -1189,6 +1197,7 @@
         "supports_legacy_thinking",
         "supports_low_reasoning_effort",
         "supports_max_reasoning_effort",
+        "supports_media_in_tool_response",
         "supports_mid_conversation_system",
         "supports_minimal_reasoning_effort",
         "supports_native_streaming",
@@ -1197,6 +1206,7 @@
         "supports_openai_prompt_cache_breakpoint",
         "supports_output_config",
         "supports_parallel_function_calling",
+        "supports_part_media_resolution",
         "supports_pdf_input",
         "supports_per_turn_control",
         "supports_prompt_cache_breakpoint",
@@ -1205,6 +1215,7 @@
         "supports_regex_lookaround",
         "supports_response_schema",
         "supports_sampling_params",
+        "supports_server_side_fallback",
         "supports_system_messages",
         "supports_thinking_cache_preservation",
         "supports_tool_choice",
@@ -1421,6 +1432,8 @@
         "langsmith_sampling_rate",
         "langsmith_tenant_id",
         "litellm_disabled_callbacks",
+        "mixpanel_project_token",
+        "mixpanel_region",
         "newrelic_api_key",
         "newrelic_region",
         "posthog_api_key",

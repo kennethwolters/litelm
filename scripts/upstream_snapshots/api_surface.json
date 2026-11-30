@@ -35,11 +35,13 @@
     "DatadogInitParams",
     "DefaultAsyncHttpxClient",
     "DefaultHttpxClient",
+    "DocumentFetchError",
     "GeminiModelInfo",
     "HUMANLOOP_PROMPT_CACHE_TTL_SECONDS",
     "ImageFetchError",
     "InternalServerError",
     "InvalidRequestError",
+    "Iterable",
     "JSONSchemaValidationError",
     "KeyManagementSettings",
     "LITELLM_CHAT_PROVIDERS",
@@ -47,6 +49,7 @@
     "LlmProviders",
     "MalformedRequestFieldError",
     "Mapping",
+    "MappingProxyType",
     "MissingMessageRoleError",
     "MockException",
     "ModelNotMappedError",
@@ -89,9 +92,6 @@
     "acompact_responses",
     "acreate_agent",
     "acreate_eval",
-    "acreate_realtime_client_secret",
-    "acreate_realtime_transcription_session",
-    "acreate_realtime_translation_client_secret",
     "acreate_run",
     "acreate_skill",
     "add_known_models",
@@ -113,8 +113,6 @@
     "alist_runs",
     "alist_skills",
     "allm_passthrough_route",
-    "arealtime_calls",
-    "arealtime_translation_calls",
     "aresponses_api_with_mcp",
     "arun_tool_loop",
     "avector_store_file_content",
@@ -153,8 +151,10 @@
     "get_responses",
     "get_run",
     "get_skill",
+    "groupby",
     "huggingface_models",
     "identify",
+    "install_known_models",
     "interactions",
     "is_bedrock_pricing_only_model",
     "is_hidden_as_retired",
@@ -168,6 +168,7 @@
     "list_runs",
     "list_skills",
     "llm_passthrough_route",
+    "load_model_cost_map_for_import",
     "log_level",
     "mark_litellm_import_complete",
     "mock_responses_api_response",
@@ -187,6 +188,7 @@
     "set_verbose",
     "suppress_startup_output",
     "together_ai_models",
+    "trace_agent",
     "turn_on_debug",
     "turn_on_json",
     "vector_store_file_content",
@@ -200,6 +202,9 @@
   "functions": {
     "__getattr__": [
       "name"
+    ],
+    "_add_provider_models": [
+      "model_cost_map"
     ],
     "_async_streaming": [
       "response",
@@ -509,9 +514,19 @@
       "custom_llm_provider",
       "provider_config"
     ],
+    "_install_provider_model_sets": [
+      "model_cost_map"
+    ],
+    "_is_a_model_of": [
+      "listing",
+      "key",
+      "value"
+    ],
     "_is_not_resent_failure": [
       "error"
     ],
+    "_known_embedding_models": [],
+    "_known_models": [],
     "_load_default_encoding": [],
     "_load_module_encoding": [],
     "_locals_snapshot": [
@@ -523,10 +538,17 @@
       "custom_llm_provider",
       "model_info",
       "base_model",
+      "api_base",
       "drop_params",
       "ensure_alternating_roles",
       "user_continue_message",
       "assistant_continue_message"
+    ],
+    "_messages_without_empty_last_user_turns": [
+      "messages",
+      "model",
+      "custom_llm_provider",
+      "route_params"
     ],
     "_messages_without_unreadable_pdfs": [
       "messages",
@@ -547,6 +569,9 @@
       "custom_llm_provider",
       "optional_params"
     ],
+    "_names_by_listing": [
+      "models"
+    ],
     "_native_output_attempt_timeout": [
       "ctx",
       "fallback"
@@ -559,6 +584,12 @@
     "_openai_key_fallback": [
       "custom_llm_provider"
     ],
+    "_openai_sdk_client_with_provider_bearer": [
+      "client",
+      "api_base",
+      "token",
+      "model"
+    ],
     "_parse_supplemental_provider_params": [
       "kwargs"
     ],
@@ -569,12 +600,17 @@
       "base_model",
       "drop_params"
     ],
-    "_populate_provider_model_sets": [
-      "model_cost_map"
-    ],
     "_provider_config_items": [
       "config"
     ],
+    "_provider_model": [
+      "key",
+      "value"
+    ],
+    "_provider_model_lists": [
+      "model_cost_map"
+    ],
+    "_provider_model_sets": [],
     "_proxy_auth_headers": [
       "proxy_auth"
     ],
@@ -584,6 +620,11 @@
       "custom_llm_provider",
       "owns_agentic_loop"
     ],
+    "_refresh_known_model_lists": [
+      "known_before",
+      "embeddings_before"
+    ],
+    "_register_async_client_cleanup_once": [],
     "_replayed_answer": [
       "done",
       "replay"
@@ -657,6 +698,9 @@
     ],
     "_without_anthropic_only_tool_keys": [
       "tool"
+    ],
+    "_write_provider_model_sets": [
+      "lists"
     ],
     "aadapter_completion": [
       "adapter_id",
@@ -845,6 +889,9 @@
     ],
     "identify": [
       "event_details"
+    ],
+    "install_known_models": [
+      "model_cost_map"
     ],
     "is_bedrock_pricing_only_model": [
       "key"
