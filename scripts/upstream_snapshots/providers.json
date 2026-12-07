@@ -98,6 +98,7 @@
     "litellm_proxy",
     "llamafile",
     "lm_studio",
+    "lyceum",
     "manus",
     "maritalk",
     "meta",
@@ -196,6 +197,7 @@
     "xiaomi_mimo",
     "xinference",
     "zai",
-    "zerogpu"
+    "zerogpu",
+    "zoom_ai"
   ]
 }

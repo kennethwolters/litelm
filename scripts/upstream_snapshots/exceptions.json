@@ -159,6 +159,12 @@
       ],
       "fields": []
     },
+    "MissingResponsesMessageRoleError": {
+      "bases": [
+        "MissingMessageRoleError"
+      ],
+      "fields": []
+    },
     "MockException": {
       "bases": [
         "openai.APIError"

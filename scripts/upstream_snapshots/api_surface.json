@@ -69,7 +69,6 @@
     "RateLimitErrorCategory",
     "RateLimitType",
     "RequestOverDeploymentTpmError",
-    "Router",
     "Sequence",
     "ServiceUnavailableError",
     "Timeout",
@@ -212,12 +211,26 @@
       "custom_llm_provider",
       "litellm_params"
     ],
+    "_await_bedrock_service_tier_attempt": [
+      "initial",
+      "tier",
+      "retry"
+    ],
     "_awaited_stream": [
       "pending"
     ],
     "_azure_completion_fakes_stream": [
       "model",
       "base_model"
+    ],
+    "_bridge_params_without_unretrievable_background_run": [
+      "optional_params",
+      "streams_upstream",
+      "routing_kwargs",
+      "model",
+      "custom_llm_provider",
+      "api_base",
+      "deployment_model_info"
     ],
     "_buffered_stream_fallback": [
       "first_attempt_params",
@@ -255,6 +268,9 @@
       "ctx"
     ],
     "_complete_bedrock": [
+      "ctx"
+    ],
+    "_complete_bedrock_attempt": [
       "ctx"
     ],
     "_complete_bedrock_mantle": [
@@ -437,6 +453,9 @@
     "_complete_xai": [
       "ctx"
     ],
+    "_completion_arguments": [
+      "values"
+    ],
     "_completion_fakes_stream": [
       "model",
       "custom_llm_provider",
@@ -453,6 +472,10 @@
       "ctx",
       "first_attempt_params",
       "first_attempt_litellm_params"
+    ],
+    "_cost_map_hidden_chat_prompt_tokens": [
+      "model",
+      "tools"
     ],
     "_cost_map_pdf_input_support": [
       "model",
@@ -509,6 +532,10 @@
       "timeout",
       "model"
     ],
+    "_hidden_chat_prompt_tokens": [
+      "model_info",
+      "tools"
+    ],
     "_history_without_unanswered_tool_search_calls": [
       "messages",
       "custom_llm_provider",
@@ -529,9 +556,6 @@
     "_known_models": [],
     "_load_default_encoding": [],
     "_load_module_encoding": [],
-    "_locals_snapshot": [
-      "values"
-    ],
     "_messages_readable_by_model": [
       "messages",
       "model",
@@ -549,6 +573,13 @@
       "model",
       "custom_llm_provider",
       "route_params"
+    ],
+    "_messages_without_gemini_slices": [
+      "messages",
+      "model",
+      "custom_llm_provider",
+      "route_params",
+      "drop_params"
     ],
     "_messages_without_unreadable_pdfs": [
       "messages",
@@ -611,6 +642,10 @@
       "model_cost_map"
     ],
     "_provider_model_sets": [],
+    "_provider_token_counter": [
+      "model",
+      "custom_llm_provider"
+    ],
     "_proxy_auth_headers": [
       "proxy_auth"
     ],
@@ -656,16 +691,19 @@
       "pending"
     ],
     "_responses_bridge_optional_params": [
-      "optional_params",
+      "mapped_params",
       "summary_alias",
       "requested",
+      "tool_choice",
+      "streams_upstream",
+      "routing_kwargs",
       "custom_llm_provider",
       "model",
       "base_model",
       "api_base",
+      "reached_api_base",
       "deployment_model_info",
-      "drop_params",
-      "additional_drop_params"
+      "drop_params"
     ],
     "_sleep_for_timeout": [
       "timeout"
