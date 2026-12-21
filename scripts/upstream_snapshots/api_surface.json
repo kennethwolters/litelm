@@ -245,9 +245,6 @@
     "_changes_provider_model_sets": [
       "lists"
     ],
-    "_complete_a2a": [
-      "ctx"
-    ],
     "_complete_aiohttp_openai": [
       "ctx"
     ],
@@ -260,7 +257,7 @@
     "_complete_anthropic": [
       "ctx"
     ],
-    "_complete_anthropic_text": [
+    "_complete_anthropic_google_cloud": [
       "ctx"
     ],
     "_complete_azure": [
@@ -278,24 +275,6 @@
     "_complete_bedrock_attempt": [
       "ctx"
     ],
-    "_complete_bedrock_mantle": [
-      "ctx"
-    ],
-    "_complete_bytez": [
-      "ctx"
-    ],
-    "_complete_cloudflare": [
-      "ctx"
-    ],
-    "_complete_cohere_chat": [
-      "ctx"
-    ],
-    "_complete_cometapi": [
-      "ctx"
-    ],
-    "_complete_compactifai": [
-      "ctx"
-    ],
     "_complete_custom": [
       "ctx"
     ],
@@ -305,52 +284,7 @@
     "_complete_custom_providers": [
       "ctx"
     ],
-    "_complete_databricks": [
-      "ctx"
-    ],
-    "_complete_databricks_agent": [
-      "ctx"
-    ],
-    "_complete_datarobot": [
-      "ctx"
-    ],
-    "_complete_deepseek": [
-      "ctx"
-    ],
-    "_complete_edenai": [
-      "ctx"
-    ],
-    "_complete_fal_ai": [
-      "ctx"
-    ],
-    "_complete_fireworks_ai": [
-      "ctx"
-    ],
     "_complete_gdc": [
-      "ctx"
-    ],
-    "_complete_gigachat": [
-      "ctx"
-    ],
-    "_complete_gradient_ai": [
-      "ctx"
-    ],
-    "_complete_groq": [
-      "ctx"
-    ],
-    "_complete_heroku": [
-      "ctx"
-    ],
-    "_complete_hosted_vllm": [
-      "ctx"
-    ],
-    "_complete_huggingface": [
-      "ctx"
-    ],
-    "_complete_langflow": [
-      "ctx"
-    ],
-    "_complete_langgraph": [
       "ctx"
     ],
     "_complete_lemonade": [
@@ -362,37 +296,16 @@
     "_complete_microsoft_365_copilot": [
       "ctx"
     ],
-    "_complete_minimax": [
-      "ctx"
-    ],
-    "_complete_mistral": [
-      "ctx"
-    ],
-    "_complete_nadir": [
-      "ctx"
-    ],
     "_complete_nlp_cloud": [
-      "ctx"
-    ],
-    "_complete_oci": [
-      "ctx"
-    ],
-    "_complete_ollama": [
-      "ctx"
-    ],
-    "_complete_ollama_chat": [
       "ctx"
     ],
     "_complete_oobabooga": [
       "ctx"
     ],
-    "_complete_opencode_go": [
-      "ctx"
-    ],
-    "_complete_openrouter": [
-      "ctx"
-    ],
     "_complete_ovhcloud": [
+      "ctx"
+    ],
+    "_complete_palm": [
       "ctx"
     ],
     "_complete_petals": [
@@ -401,22 +314,13 @@
     "_complete_predibase": [
       "ctx"
     ],
-    "_complete_ragflow": [
-      "ctx"
-    ],
     "_complete_replicate": [
       "ctx"
     ],
     "_complete_sagemaker": [
       "ctx"
     ],
-    "_complete_sagemaker_chat": [
-      "ctx"
-    ],
     "_complete_sap": [
-      "ctx"
-    ],
-    "_complete_scaledown": [
       "ctx"
     ],
     "_complete_snowflake": [
@@ -431,15 +335,6 @@
     "_complete_text_completion_openai": [
       "ctx"
     ],
-    "_complete_together_ai": [
-      "ctx"
-    ],
-    "_complete_triton": [
-      "ctx"
-    ],
-    "_complete_vercel_ai_gateway": [
-      "ctx"
-    ],
     "_complete_vertex_ai": [
       "ctx"
     ],
@@ -452,10 +347,7 @@
     "_complete_watsonx": [
       "ctx"
     ],
-    "_complete_watsonx_text": [
-      "ctx"
-    ],
-    "_complete_xai": [
+    "_complete_with_provider_config": [
       "ctx"
     ],
     "_completion_arguments": [
@@ -469,6 +361,11 @@
       "fake_stream_requested",
       "base_model",
       "bridges_to_responses_api"
+    ],
+    "_completion_route": [
+      "model",
+      "custom_llm_provider",
+      "text_completion"
     ],
     "_completion_supports_httpx_timeout": [
       "custom_llm_provider"
@@ -520,6 +417,9 @@
       "configured",
       "model",
       "drop_params"
+    ],
+    "_exact_routes": [
+      "routes"
     ],
     "_fold_into_known_models": [
       "lists"
@@ -720,6 +620,45 @@
       "deployment_model_info",
       "drop_params"
     ],
+    "_route_when": [
+      "matches",
+      "route"
+    ],
+    "_routes_to_custom_llm": [
+      "model",
+      "custom_llm_provider",
+      "text_completion"
+    ],
+    "_routes_to_openai_chat": [
+      "model",
+      "custom_llm_provider",
+      "text_completion"
+    ],
+    "_routes_to_openai_text_completion": [
+      "model",
+      "custom_llm_provider",
+      "text_completion"
+    ],
+    "_routes_to_ovhcloud": [
+      "model",
+      "custom_llm_provider",
+      "text_completion"
+    ],
+    "_routes_to_petals": [
+      "model",
+      "custom_llm_provider",
+      "text_completion"
+    ],
+    "_routes_to_replicate": [
+      "model",
+      "custom_llm_provider",
+      "text_completion"
+    ],
+    "_routes_to_snowflake": [
+      "model",
+      "custom_llm_provider",
+      "text_completion"
+    ],
     "_sleep_for_timeout": [
       "timeout"
     ],
@@ -748,6 +687,9 @@
       "api_key",
       "model",
       "has_client"
+    ],
+    "_volcengine_ark_key": [
+      "custom_llm_provider"
     ],
     "_without_anthropic_only_tool_keys": [
       "tool"

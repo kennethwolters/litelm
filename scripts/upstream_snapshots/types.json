@@ -274,11 +274,13 @@
         "supports_image_input",
         "supports_logit_bias",
         "supports_logprobs",
+        "supports_max_completion_tokens",
         "supports_multimodal",
         "supports_parallel_tool_use_config",
         "supports_search_tools_with_functions",
         "supports_speed",
         "supports_stop_sequences",
+        "supports_stream_options",
         "supports_tool_schema_defs"
       ]
     },
@@ -856,6 +858,7 @@
         "CostMapCapabilityInfo"
       ],
       "fields": [
+        "batch_pricing_from_base_model",
         "supported_openai_params"
       ]
     },
@@ -1254,6 +1257,7 @@
         "supports_response_schema",
         "supports_sampling_params",
         "supports_server_side_fallback",
+        "supports_service_tier",
         "supports_speech_metadata",
         "supports_system_messages",
         "supports_thinking_cache_preservation",
@@ -1448,6 +1452,7 @@
         "arize_api_key",
         "arize_error_sampling_rate",
         "arize_otlp_protocol",
+        "arize_project_name",
         "arize_space_id",
         "arize_space_key",
         "arize_success_sampling_rate",
@@ -1737,6 +1742,7 @@
         "error_rate_limit_type",
         "llm_provider",
         "normalized_error",
+        "provider_specific_fields",
         "traceback"
       ]
     },
